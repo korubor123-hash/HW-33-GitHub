@@ -77,3 +77,63 @@ body {
     height: 100%;
     min-height: 580px;
 }
+
+.s2 {
+    padding: 60px;
+}
+
+.d5 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px
+}
+
+.c1,
+.c2,
+.c3 {
+    width: 350px;
+    height: 250px;
+    background: rgb(243, 243, 243);
+    border-radius: 25px;
+    padding: 35px 40px;
+    min-height: 225px;
+    transition: transform .2s
+}
+
+.c1:hover,
+.c2:hover,
+.c3:hover {
+    background: white;
+    transform: translateY(-3px)
+}
+
+.d6 {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 20px;
+}
+
+.i2,
+.i3,
+.i4 {
+    width: 100%;
+    height: 100%;
+}
+
+.t3,
+.t5,
+.t7 {
+    font-size: 30px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.t4,
+.t6,
+.t8 {
+    font-size: 23px;
+    color: rgb(125, 125, 125);
+    margin: 0;
+}
